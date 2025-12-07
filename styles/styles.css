@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+    background: #f7f7f7;
+    font-family: cursive;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    background: #000;
+    padding: 15px 40px;
+    justify-content: space-between;
+
+   
+}
+
+.logo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #ddd;
+    font-size: 16px;
+}
+
+.nav-links a:hover{
+    color: #4dabf7;
+}
+
+
+
+
+.footer-section{
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px 0px;
+}
+
+
+
+.section{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.hero-img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(255,0,0,0.5);
+    padding: 2px;
+}
+
+.hero-section h1{
+    font-size: 35px;
+    color: #111;
+}
+
+.hero-section p{
+    font-size: 18px;
+    color: #555;
+    margin: 0;
+}
+
+.about-section{
+    text-align: center;
+}
+
+.socials{
+    display: flex;
+    gap: 20px;
+}
+
+.socials a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #4dabf7;
+}
+
+.socials a:hover{
+    color: #1c7ed6;
+}
+
+
+.work-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+}
+
+.card{
+    flex: 1;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    box-shadow: 0 0 8px rgba(0,0,0.0.3);
+    
+}
+
+.card button{
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background: #444;
+}
